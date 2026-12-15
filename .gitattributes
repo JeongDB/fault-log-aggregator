@@ -1,0 +1,5 @@
+# 배치파일은 줄바꿈(CRLF)을 그대로 보관 — LF로 바뀌면 cmd 의 goto/라벨이 깨짐
+*.bat -text
+*.zip binary
+*.xlsx binary
+*.pptx binary
